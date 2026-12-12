@@ -153,6 +153,22 @@ Five existing automated tests passed:
 
 ---
 
+
+### 50-Email Batch Evaluation
+
+A separate batch evaluation was executed using `sample_emails.json` and `evaluate_sample_emails.py`.
+
+| Metric | Observed Result |
+|---|---:|
+| Customer emails submitted | 50 |
+| Successful API responses | 50 |
+| Drafts created | 50 |
+| API failures | 0 |
+| Human review required | Yes |
+
+All 50 scenarios completed successfully at the API level. This verifies request processing and draft creation, not factual answer accuracy or customer-readiness.
+
+Detailed per-email results are stored in `task2_inbox_agent/data/evaluation_results.json`.
 ## 5. Model Comparison
 
 A formal model comparison has not been completed.
@@ -201,3 +217,4 @@ No numerical accuracy, latency or cost claims are made without measurements.
 9. Measure accuracy, latency and cost through repeatable experiments.
 
 **Evaluation principle:** Only tests that have actually been executed with recorded outcomes should be reported as completed results.
+
