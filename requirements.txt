@@ -1,0 +1,10 @@
+﻿fastapi
+uvicorn[standard]
+pydantic[email]
+httpx
+beautifulsoup4
+lxml
+sentence-transformers
+numpy
+python-dotenv
+pytest

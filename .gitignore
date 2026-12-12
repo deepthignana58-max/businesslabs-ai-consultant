@@ -1,0 +1,33 @@
+# API secrets
+.env
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+
+# Runtime databases
+task2_inbox_agent/data/inbox.db
+task3_meeting_scope/data/projects.db
+
+# Temporary scraping state
+task1_knowledge_brain/data/checkpoint.json
+
+# Temporary development scripts
+check_database.py
+evaluation_task1_code.txt
+remaining_code.txt
+test_answer.py
+test_article.py
+test_article_urls.py
+test_search.py
+test_sitemap.py
+verify_import.py
+task1_knowledge_brain/inspect_article.py
+task1_knowledge_brain/test_article.py
+task1_knowledge_brain/test_sitemap.py

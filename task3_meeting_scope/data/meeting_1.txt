@@ -1,0 +1,9 @@
+Client: We run an online education platform.
+Goal: Build a student portal where students can register, log in, view courses, track progress and download certificates.
+Requirements:
+- Student registration and authentication.
+- Course dashboard.
+- Progress tracking.
+- Certificate generation.
+Constraint: Launch within 8 weeks.
+Budget: Not yet finalized.

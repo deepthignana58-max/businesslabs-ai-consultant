@@ -1,0 +1,9 @@
+Client: We manage a local healthcare appointment service.
+Goal: Create a web application for patients and clinic administrators.
+Requirements:
+- Patient registration and login.
+- Appointment booking and cancellation.
+- Admin dashboard.
+- Email notifications for appointment confirmation.
+Constraint: The first version must be delivered within 6 weeks.
+Budget: Limited budget.

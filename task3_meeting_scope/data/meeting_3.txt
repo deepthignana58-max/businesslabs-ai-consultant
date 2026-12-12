@@ -1,0 +1,9 @@
+Client: We need an e-commerce website for a small retail business.
+Goal: Allow customers to browse products and place orders online.
+Requirements:
+- Product catalogue and search.
+- Customer registration and login.
+- Shopping cart and checkout.
+- Admin product management.
+Constraint: Website should be launched within 10 weeks.
+Follow-up: We also want a mobile application, loyalty points, live delivery tracking and integration with an external accounting platform.
