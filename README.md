@@ -1,4 +1,4 @@
-# BusinessLabs AI Consultant
+﻿# BusinessLabs AI Consultant
 
 A Python-based project containing three connected workflows for business support automation.
 
@@ -32,7 +32,7 @@ Python, FastAPI, SQLite, Pydantic, httpx, Sentence Transformers, BeautifulSoup, 
 ## Setup
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/deepthignana58-max/businesslabs-ai-consultant.git
 cd businesslabs-ai-consultant
 
 python -m venv .venv
@@ -52,21 +52,10 @@ pip install -r requirements.txt
 
 ## Run the Applications
 
-Open three terminal windows with the virtual environment activated.
+On Windows PowerShell, run the following command to start all three services:
 
-**Terminal 1: Knowledge Brain**
-```bash
-uvicorn task1_knowledge_brain.app.main:app --reload --port 8000
-```
-
-**Terminal 2: Inbox Agent**
-```bash
-uvicorn task2_inbox_agent.app.main:app --reload --port 8001
-```
-
-**Terminal 3: Meeting-to-SOW**
-```bash
-uvicorn task3_meeting_scope.app.main:app --reload --port 8002
+```powershell
+.\run_all.ps1
 ```
 
 API documentation is available at `/docs` on each service port.
@@ -86,3 +75,5 @@ pytest -q
 ## Current Implementation Notes
 
 This is a working prototype. Knowledge answers and email drafts currently use deterministic logic and templates rather than Claude-generated responses. Email sending is simulated using a mock outbox. Meeting analysis and effort estimates use heuristic rules. See `DESIGN.md` and `EVALS.md` for details.
+
+
