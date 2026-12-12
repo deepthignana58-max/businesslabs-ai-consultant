@@ -1,4 +1,5 @@
 
+import logging
 from datetime import datetime, timezone
 from typing import Optional
 
@@ -7,6 +8,8 @@ from pydantic import BaseModel, Field
 
 from task1_knowledge_brain.app.ingestion.database import get_connection
 from task1_knowledge_brain.app.retrieval.answer import generate_answer
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter()
 
@@ -50,6 +53,7 @@ def query_knowledge(request: QueryRequest):
         return result
 
     except Exception:
+        logger.exception("Knowledge query failed")
         raise HTTPException(
             status_code=500,
             detail="Knowledge query failed.",
@@ -97,7 +101,6 @@ def get_pending_escalations():
     }
 
 
-
 @router.post("/escalations/{escalation_id}/resolve")
 def resolve_escalation(escalation_id: int, expert_response: str):
     with get_connection() as connection:
@@ -130,7 +133,6 @@ def resolve_escalation(escalation_id: int, expert_response: str):
         "escalation_id": escalation_id,
         "status": "resolved",
     }
-
 
 
 @router.post("/feedback")
